@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL Lawyer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/docs.theme.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+
+    <script src="js/jquery-3.2.1.slim.min.js" defer></script>
+    <script src="js/bootstrap.min.js" defer></script>
+    <script src="js/popper.min.js" defer></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script src="js/app.js"></script>
+    <script src="js/highlight.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="https://apis.google.com/js/platform.js?onload=renderButton" async defer></script>
+<style>
+  .container {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+  <div id="root" style="width: 100%; max-width: 1440px;">
+<div class="container" id="desktop-version">
+   <div class="chat_process">
+    <!-----------------Header--------------------->
+     <div class="header">
+        <div class="logo">
+            <a href="#">
+            <img src="img/top-logo.png" alt="RN5 Logo" class="logo_image">
+            <span>RN5 CHAT</span></a>
+        </div>
+        <div class="right_header">
+            <span class="activate_pro">Activate PRO</span>
+            <div class="faq">
+                <span class="faq_text">FAQ</span>
+                <span class="faq_side">|</span>
+            </div>
+            <span class="language">
+                <div class="language_button_chat">
+                    <button onclick="toggleLanguage()">ENG</button>
+                  </div>
+                  <span class="language_side">|</span>
+            </span>
+            <div class="bright_img">
+              <button id="night-mode-button"><img src="img/logo.png" alt="bright" class="day-mode-img"><img src="img/night-mode.png" alt="bright" class="night-mode-img"></button>
+            </div>
+            <div class="login_id">
+                <span class="login_id_text" id="user-email">Login Email ID</span>
+            </div>
+            
+        </div>
+        
+     </div>
+     <!-----------------Header-End--------------------->
+     <!-----------------Chat-Process-Start--------------------->
+
+
+<div class="container">
+    <div class="row chat_info">
+        <div class="col-sm-3 text_detail">
+            <div class="chat_left">
+                <span class="heading" id="user-email">Hello, Anuj Yadav 👋</span>
+                <span class="new-chat"><a href="#">+ New chat</a></span>
+                <div class="bookmark-history">
+                    <span class="bookmarks">Bookmarks:</span>
+                    <span class="bookmarks_text">No bookmarks yet :(</span>
+                    <span class="history">History:</span>
+                </div>
+            </div>
+                
+        </div>
+
+        <div class="col-sm-6 text_detail_center">
+            <div class="chat-section">
+                <div class="chat_header">
+                    <img src="img/top-logo.png" alt="logo">
+                    <span class="chat_header_text">AI Lawyer ✍️</span>
+                </div>
+                <div class="message">
+                    <span class="sender">User1:</span>
+                    <span class="message-body">Hello, how are you?</span>
+                </div>
+                <div class="message">
+                    <span class="sender">User2:</span>
+                    <span class="message-body">I'm good, thank you!</span>
+                </div>
+            </div>
+        
+            <div class="input-section">
+                <input type="text" id="message-input" style="background-image: url(img/attach.png);" placeholder="Ask something!">
+                <button onclick="sendMessage()"><img src="img/submit.png" alt="submit"></button>
+            </div>
+        
+        </div>
+
+        <div class="col-sm-3 features_detail" style="overflow-y: scroll;">
+          <div class="accordion" id="accordionExample">
+            <h2 class="other-features">Other features 🦾</h2>
+            <!---------------------1--------------------->
+              <div class="card">
+                <div class="card-header" id="headingOne">
+                  <h2 class="m-0">
+                    <button class="btn btn-link btn-block text-left" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                      Agreement Summary
+                    </button>
+                  </h2>
+                </div>
+            
+                <div id="collapseOne" class="collapse show" aria-labelledby="headingOne" data-parent="#accordionExample">
+                  <div class="card-body">
+                    <form action="upload.php" method="post" enctype="multipart/form-data">
+                        <label for="file">Upload documents</label>
+                        <input id="file-input" type="file" accept=".pdf" hidden="">
+                        <label for="file-input" class="file-input" style="margin-top: 0px; color: rgb(0, 0, 0);">Click to browse or drag and drop PDF file</label>
+                  </div>
+                </div>
+              </div>
+              <!----------------------2-------------------->
+              <div class="card">
+                <div class="card-header" id="headingTwo">
+                  <h2 class="m-0">
+                    <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                      Compare agreements
+                    </button>
+                  </h2>
+                </div>
+                <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+                  <div class="card-body">
+                    <form action="upload.php" method="post" enctype="multipart/form-data">
+                      <label for="file">Upload documents</label>
+                      <input id="file-input" type="file" accept=".pdf" hidden="">
+                      <label for="file-input" class="file-input" style="margin-top: 0px; color: rgb(0, 0, 0);">Click to browse or drag and drop PDF file</label>
+                      <input id="file-input" type="file" accept=".pdf" hidden="">
+                      <label for="file-input" class="file-input" style="margin-top: 0px; color: rgb(0, 0, 0);">Click to browse or drag and drop PDF file</label>
+                  </form>
+                  </div>
+                </div>
+              </div>
+              <!----------------------3--------------------->
+              <div class="card">
+                <div class="card-header" id="headingThree">
+                  <h2 class="m-0">
+                    <button class="btn btn-link btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                      Create an agreement
+                    </button>
+                  </h2>
+                </div>
+                <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordionExample">
+                  <div class="card-body">
+                    <form style="margin: 0px; padding: 0px; width: 100%; background: none;">
+                      <div style="text-align: center; padding-top: 10px; width: 250px;">
+                      <span class="file-input-header" style="color: rgb(0, 0, 0);">Complete the form.</span><br>
+                      <span class="file-input-header" style="color: rgb(0, 0, 0);">Any field can be skipped.</span>
+                      <label for="file-input-1" class="file-input-create" style="color: rgb(0, 0, 0);">Identify parties</label>
+                      <input id="file-input-1" type="text" placeholder="Me and my friend Sarah" class="create-input create-input-light">
+                      <label for="file-input-2" class="file-input-create" style="color: rgb(0, 0, 0);">Define purpose</label>
+                      <input id="file-input-2" type="text" placeholder="To share my toy with Sarah" class="create-input create-input-light">
+                      <label for="file-input-3" class="file-input-create" style="color: rgb(0, 0, 0);">Outline obligations</label>
+                      <input id="file-input-3" type="text" placeholder="Take turns playing with toy" class="create-input create-input-light">
+                      <label for="file-input-4" class="file-input-create" style="color: rgb(0, 0, 0);">Determine consequences</label>
+                      <input id="file-input-4" type="text" placeholder="Sarah gives snack if no play" class="create-input create-input-light">
+                      <label for="file-input-5" class="file-input-create" style="color: rgb(0, 0, 0);">Specify dates</label>
+                      <input id="file-input-5" type="text" placeholder="Starts today, ends in a week" class="create-input create-input-light">
+                      <label for="file-input-6" class="file-input-create" style="color: rgb(0, 0, 0);">Identify jurisdiction</label>
+                      <input id="file-input-6" type="text" placeholder="California, USA" class="create-input create-input-light">
+                      <label for="file-input-7" class="file-input-create" style="color: rgb(0, 0, 0);"> Determine signing method</label>
+                      <input id="file-input-7" type="text" placeholder="Online or sign with pen" class="create-input create-input-light">
+                      <button class="features-button-finish features-button-finish-light">Generate</button>
+                      </div>
+                      </form>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="features-button-container">
+                <button class="features-more features-more-light">
+                More in development ...
+                </button>
+                </div>
+            </div>
+<!--------------------------------------------------end--------------------------------------------------------->
+            <div class="accordion" id="accordionExample5">
+              <h2 class="other-features">Earn with AI Lawyer 💸</h2>
+                <div class="card">
+                  <div class="card-header" id="headingOne">
+                    <h2 class="m-0">
+                      <button class="btn btn-link btn-block text-left" type="button" data-toggle="collapse" data-target="#collapsefour" aria-expanded="true" aria-controls="collapsefour">
+                        up to $30/mo per referral
+                      </button>
+                    </h2>
+                  </div>
+              
+                  <div id="collapsefour" class="collapse show" aria-labelledby="headingOne" data-parent="#accordionExample5">
+        <div class="card-body">
+          <p>Earn up to $30 per month for each user who signs up through your AI Lawyer affiliate link. Refer 1000 users and earn $360,000 annually as long as they remain paying customers. Start earning passive income now.</p>
+          <button class="learn-more">Learn more</button>
+        </div>
+      </div>
+                </div>
+              
+              </div>
+<!-----------------------------------------------------last-accordion----------------------------------------------------->
+              <div class="accordion" id="accordionExample6">
+                <h2 class="other-features">Connect AI Lawyer to your website 🤖</h2>
+                  <div class="card">
+                    <div class="card-header" id="headingOne">
+                      <h2 class="m-0">
+                        <button class="btn btn-link btn-block text-left" type="button" data-toggle="collapse" data-target="#collapsefive" aria-expanded="true" aria-controls="collapsefive">
+                          I want more clients
+                        </button>
+                      </h2>
+                    </div>
+                
+                    <div id="collapsefive" class="collapse show" aria-labelledby="headingOne" data-parent="#accordionExample6">
+          <div class="card-body">
+            <p>Revolutionize client communication for your law firm with our AI chatbot. Save time and resources by effortlessly connecting with clients and identifying hot leads.</p>
+            <button class="learn-more">Learn more</button>
+          </div>
+        </div>
+                  </div>
+                
+                </div>
+    </div>
+    </div>
+</div>
+<!-----------------Chat-Process-End-------------------->
+     <!-------------------Footer------------------->
+     <div class="footer">
+        <div class="footer_link">
+            <ul>
+                <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+            </ul>
+        </div>
+        <div class="footer_middle-text">
+            <span class="middle-text">AI Lawyer (c) 2023</span>
+        </div>
+        <div class="privacy">
+            <span><a href="#">Privacy</a> | </span>
+            <span><a href="#">Terms</a></span>
+        </div>
+     </div>
+     <!-------------------Footer-End------------------->
+   </div>
+</div>
+</div>
+<!-------------------------------------Responsive-Design--------------------------------------->
+
+
+<!-------------------------------------Script-Starts-------------------------------------->
+
+<!---------------Start-Chat-Script----------------->
+<script>
+	function addSearchHistory(searchText) {
+            var searchHistoryList = document.getElementById("search-history-list");
+            var listItem = document.createElement("li");
+            listItem.innerText = searchText;
+            searchHistoryList.appendChild(listItem);
+        }
+		
+    function sendMessage() {
+        var messageInput = document.getElementById("message-input");
+        var message = messageInput.value;
+        
+        if (message !== "") {
+            var chatSection = document.getElementsByClassName("chat-section")[0];
+            var messageDiv = document.createElement("div");
+            messageDiv.classList.add("message");
+
+            var senderSpan = document.createElement("span");
+            senderSpan.classList.add("sender");
+            senderSpan.innerText = "User1:";
+
+            var messageBodySpan = document.createElement("span");
+            messageBodySpan.classList.add("message-body");
+            messageBodySpan.innerText = message;
+
+            messageDiv.appendChild(senderSpan);
+            messageDiv.appendChild(messageBodySpan);
+            chatSection.appendChild(messageDiv);
+
+            messageInput.value = "";
+        }
+    }
+</script>
+<!---------------End-Chat-Script----------------->
+<!---------------Start-language-Script----------------->
+<script>
+  var currentLanguage = 'en';
+  var languageLabels = {
+    'en': 'English',
+    'hi': 'हिंदी',
+    'fr': 'Français'
+  };
+  
+  function toggleLanguage() {
+    if (currentLanguage === 'en') {
+      currentLanguage = 'hi';
+    } else if (currentLanguage === 'hi') {
+      currentLanguage = 'fr';
+    } else {
+      currentLanguage = 'en';
+    }
+  
+    var htmlElement = document.getElementsByTagName("html")[0];
+    htmlElement.setAttribute("lang", currentLanguage);
+    document.getElementsByTagName("button")[0].innerHTML = languageLabels[currentLanguage];
+  }
+  </script>
+<!---------------End-language-Script----------------->
+<!---------------Start-Accordian-Script----------------->
+<script>
+    var acc = document.getElementsByClassName("accordion");
+    var i;
+  
+    for (i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        var panel = this.nextElementSibling;
+        if (panel.style.display === "block") {
+          panel.style.display = "none";
+        } else {
+          panel.style.display = "block";
+        }
+      });
+    }
+  </script>
+<!---------------End-Accordian-Script---------------->
+<!---------------Start-Night-mode-Script---------------->
+<script>
+  // JavaScript code to toggle night mode
+function toggleNightMode() {
+  var body = document.body;
+  body.classList.toggle("night-mode");
+}
+
+// Event listener to trigger the toggle function
+var nightModeButton = document.getElementById("night-mode-button");
+nightModeButton.addEventListener("click", toggleNightMode);
+</script>
+<!---------------End-Night-mode-Script---------------->
+<script>
+  function onSignIn(googleUser) {
+    var profile = googleUser.getBasicProfile();
+    var email = profile.getEmail();
+    window.location.href = "your_local_site.html?email=" + encodeURIComponent(email);
+  }
+
+  function renderButton() {
+    gapi.signin2.render('google-signin-button', {
+      'scope': 'profile email',
+      'onsuccess': onSignIn
+    });
+  }
+</script>
+
+<script src="https://apis.google.com/js/platform.js?onload=renderButton" async defer></script>
+
+<script>
+  // Retrieve the email address from the query parameter
+var urlParams = new URLSearchParams(window.location.search);
+var email = urlParams.get('email');
+
+// Display the email address in the header or any other element
+var headerElement = document.getElementById('header');
+headerElement.innerText = "Welcome, " + email + "!";
+</script>
+<!-------------------------------------Script-End-------------------------------------->
+</body>
+</html>
